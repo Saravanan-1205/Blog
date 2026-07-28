@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="BlogSphere — ideas worth sharing." />
+    <title>BlogSphere — Ideas worth sharing</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="grain"></div>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="BlogSphere home"><span class="brand-mark">B</span>BlogSphere</a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#discover">Discover</a><a href="#topics">Topics</a><a href="#authors">Writers</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-button theme-toggle" aria-label="Switch color theme"><i data-lucide="sun"></i></button>
+        <a class="login-button" href="login.html">Log in</a>
+        <a class="write-button" href="dashboard.html"><i data-lucide="pen-line"></i><span>Write a story</span></a>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> A home for curious minds</p>
+          <h1 id="hero-title">Where ideas<br /><em>find their people.</em></h1>
+          <p class="hero-description">Read thoughtful stories from people who care about the world, their work, and the small details in between.</p>
+          <form class="hero-search" id="hero-search">
+            <i data-lucide="search"></i><input id="search-input" type="search" placeholder="Search stories, topics, or writers" aria-label="Search stories" />
+            <button aria-label="Search"><i data-lucide="arrow-up-right"></i></button>
+          </form>
+          <div class="reader-line"><div class="avatar-stack"><img src="https://i.pravatar.cc/80?img=32" alt="" /><img src="https://i.pravatar.cc/80?img=47" alt="" /><img src="https://i.pravatar.cc/80?img=12" alt="" /></div><span>Join <strong>42,000+</strong> curious readers</span></div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="sun"></div><div class="arch arch-one"></div><div class="arch arch-two"></div><div class="moon"></div>
+          <div class="story-note note-one">Good ideas<br />deserve a home <span>↗</span></div>
+          <div class="story-note note-two"><i data-lucide="sparkles"></i> Made for thinking</div>
+          <div class="star star-one">✦</div><div class="star star-two">✦</div>
+        </div>
+      </section>
+
+      <section class="trending-wrap" id="discover">
+        <div class="section-head"><div><p class="eyebrow"><span></span> Popular this week</p><h2>Trending stories</h2></div><a href="#latest" class="text-link">Explore all <i data-lucide="arrow-up-right"></i></a></div>
+        <div class="featured-grid" id="trending-blogs">
+          <article class="featured-card" data-title="The quiet art of doing less, better" data-category="Lifestyle">
+            <div class="article-image image-a"><span class="image-label">Slow living</span><div class="paper-shape">less<br /><em>but better</em></div></div>
+            <div class="article-content"><div class="meta"><span class="category">LIFESTYLE</span><span>·</span><span>8 min read</span></div><h3>The quiet art of doing less, better</h3><p>In a world that rewards urgency, choosing a gentler pace is a radical act.</p><div class="author-row"><img src="https://i.pravatar.cc/80?img=47" alt="Priya Sharma" /><span>Priya Sharma <small>Jun 12</small></span><button class="bookmark" aria-label="Bookmark story"><i data-lucide="bookmark"></i></button></div></div>
+          </article>
+          <article class="featured-card" data-title="What happens when AI learns to wonder?" data-category="AI">
+            <div class="article-image image-b"><span class="image-label">Future notes</span><div class="orb orb-1"></div><div class="orb orb-2"></div><div class="orb orb-3"></div></div>
+            <div class="article-content"><div class="meta"><span class="category blue">ARTIFICIAL INTELLIGENCE</span><span>·</span><span>6 min read</span></div><h3>What happens when AI learns to wonder?</h3><p>Beyond answers and algorithms: imagining technology with a sense of curiosity.</p><div class="author-row"><img src="https://i.pravatar.cc/80?img=11" alt="Julian West" /><span>Julian West <small>Jun 10</small></span><button class="bookmark" aria-label="Bookmark story"><i data-lucide="bookmark"></i></button></div></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="topics-section" id="topics"><div class="section-head"><div><p class="eyebrow"><span></span> Find your corner</p><h2>Explore by topic</h2></div><button class="text-link topic-next">View all topics <i data-lucide="arrow-right"></i></button></div><div class="topic-list" id="topic-list"><button class="topic active">All stories <b>124</b></button><button class="topic">Technology <b>38</b></button><button class="topic">Design <b>21</b></button><button class="topic">Culture <b>18</b></button><button class="topic">Business <b>16</b></button><button class="topic">Personal growth <b>31</b></button></div></section>
+
+      <section class="latest-section" id="latest">
+        <div class="section-head"><div><p class="eyebrow"><span></span> Fresh from the community</p><h2>Latest stories</h2></div><div class="sort-wrap"><span>Sort by</span><select aria-label="Sort stories"><option>Most recent</option><option>Most popular</option><option>Most discussed</option></select></div></div>
+        <div class="content-layout"><div class="story-list" id="story-list">
+          <article class="story-row" data-title="A designer's guide to noticing more" data-category="Design"><div class="story-number">01</div><div class="story-copy"><div class="meta"><span class="category coral">DESIGN</span><span>·</span><span>5 min read</span></div><h3>A designer's guide to noticing more</h3><p>The most powerful tool in your creative practice isn't software. It's attention.</p><div class="story-author"><img src="https://i.pravatar.cc/80?img=5" alt="Elena Martin" />Elena Martin <span>· May 28</span></div></div><div class="story-thumb thumb-a"></div><button class="bookmark" aria-label="Bookmark story"><i data-lucide="bookmark"></i></button></article>
+          <article class="story-row" data-title="Building a career that leaves room for a life" data-category="Career"><div class="story-number">02</div><div class="story-copy"><div class="meta"><span class="category green">CAREER</span><span>·</span><span>7 min read</span></div><h3>Building a career that leaves room for a life</h3><p>Ambition and contentment don't need to be opposing forces.</p><div class="story-author"><img src="https://i.pravatar.cc/80?img=33" alt="Marcus Lee" />Marcus Lee <span>· May 26</span></div></div><div class="story-thumb thumb-b"></div><button class="bookmark" aria-label="Bookmark story"><i data-lucide="bookmark"></i></button></article>
+          <article class="story-row" data-title="The tiny rituals that make remote teams feel human" data-category="Work"><div class="story-number">03</div><div class="story-copy"><div class="meta"><span class="category purple">WORK & LIFE</span><span>·</span><span>4 min read</span></div><h3>The tiny rituals that make remote teams feel human</h3><p>Small moments of connection create the culture we actually want to work in.</p><div class="story-author"><img src="https://i.pravatar.cc/80?img=44" alt="Sofia Khan" />Sofia Khan <span>· May 24</span></div></div><div class="story-thumb thumb-c"></div><button class="bookmark" aria-label="Bookmark story"><i data-lucide="bookmark"></i></button></article>
+        </div>
+        <aside class="newsletter"><div class="newsletter-icon"><i data-lucide="mail"></i></div><p class="eyebrow">THE SUNDAY LETTER</p><h3>A little thinking<br />for your inbox.</h3><p>One hand-picked story and a fresh perspective, every Sunday morning.</p><form id="newsletter-form"><input type="email" placeholder="Your email address" required aria-label="Email address" /><button type="submit">Subscribe <i data-lucide="arrow-right"></i></button></form><small>No noise. Unsubscribe anytime.</small></aside></div>
+      </section>
+
+      <section class="writers" id="authors"><p class="eyebrow"><span></span> Voices to follow</p><div class="section-head"><h2>Meet the writers</h2><a href="#authors" class="text-link">See all writers <i data-lucide="arrow-up-right"></i></a></div><div class="writer-grid"><article><img src="https://i.pravatar.cc/160?img=15" alt="Aisha Patel" /><h3>Aisha Patel</h3><p>Writer & anthropologist</p><button>Follow <i data-lucide="plus"></i></button></article><article><img src="https://i.pravatar.cc/160?img=68" alt="Noah Williams" /><h3>Noah Williams</h3><p>Designing better systems</p><button>Follow <i data-lucide="plus"></i></button></article><article><img src="https://i.pravatar.cc/160?img=27" alt="Mina Okafor" /><h3>Mina Okafor</h3><p>Culture, books & the web</p><button>Follow <i data-lucide="plus"></i></button></article><article><img src="https://i.pravatar.cc/160?img=52" alt="Theo Garcia" /><h3>Theo Garcia</h3><p>Building things slowly</p><button>Follow <i data-lucide="plus"></i></button></article></div></section>
+    </main>
+    <footer><a class="brand" href="#top"><span class="brand-mark">B</span>BlogSphere</a><p>Made for ideas that matter.</p><div><a href="#top">About</a><a href="#top">Guidelines</a><a href="#top">Privacy</a></div></footer>
+
+    <div class="modal" id="modal" aria-hidden="true"><div class="modal-card"><button class="modal-close" aria-label="Close"><i data-lucide="x"></i></button><div id="modal-content"></div></div></div><div class="toast" id="toast" role="status"></div>
+    <script src="https://unpkg.com/lucide@latest"></script><script src="auth-client.js"></script><script src="app.js"></script>
+  </body>
+</html>
