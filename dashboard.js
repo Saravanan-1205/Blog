@@ -61,4 +61,5 @@ document.querySelectorAll('[data-tab]').forEach(button => button.onclick = () =>
 ['#new-story', '#new-story-2'].forEach(id => $(id).onclick = () => openStoryEditor());
 $('#editor-close').onclick = () => $('#editor-modal').classList.remove('show'); $('#editor-modal').onclick = event => { if (event.target.id === 'editor-modal') event.currentTarget.classList.remove('show'); };
 $('#logout').onclick = async () => { try { await BlogSphere.request('/auth/logout', { method: 'POST' }); } finally { BlogSphere.setToken(null); location.href = 'login.html'; } };
-loadDashboard().catch(error => { console.error(error); toast(error.message); });
+document.addEventListener('click', event => { const card = event.target.closest('.dash-post'); if (!card || event.target.closest('button')) return; const control = card.querySelector('[data-like], [data-comment]'); const id = control?.dataset.like || control?.dataset.comment; if (id) location.href = `blog.html?id=${id}`; });
+loadDashboard().then(() => document.querySelector('[data-tab="discover"]').click()).catch(error => { console.error(error); toast(error.message); });
